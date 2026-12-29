@@ -1,0 +1,46 @@
+% !TeX program = lualatex
+\documentclass[11pt,oneside,headings=small,parskip=half,numbers=noenddot]{scrbook}
+\input{preamble}
+\hypersetup{pdftitle={Теория на множествата},pdfsubject={Записки от бакалавърски курс}}
+\setcounter{tocdepth}{1}
+
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{0.19\textheight}
+\begin{center}
+  {\Huge\bfseries Теория на множествата\par}
+  \medskip
+  {\large Записки от бакалавърски курс\par}
+\end{center}
+\vfill
+\begin{center}
+  \begin{minipage}{0.8\textwidth}
+    \small
+    Изданието следва ръкописа от 2009~г. В него са поправени печатни грешки
+    и са преработени отделни доказателства. Текстът не е преминал цялостна
+    математическа проверка. В хранилището са запазени първоначалният
+    ръкопис, задачите и бележки за промените.
+  \end{minipage}
+  \par\medskip
+  \licenseNotice
+\end{center}
+\vspace*{0.08\textheight}
+
+\tableofcontents
+\mainmatter
+\input{chapters/01-russell}
+\input{chapters/02-axioms}
+\input{chapters/03-relations}
+\input{chapters/04-functions}
+\input{chapters/05-equinumerosity}
+\input{chapters/06-cardinality}
+\input{chapters/07-power-set}
+\input{chapters/08-countability}
+\input{chapters/09-orders}
+\input{chapters/10-dense-orders}
+\input{chapters/11-lattices}
+\input{chapters/12-ordinals}
+\input{chapters/13-recursion}
+\input{chapters/14-choice}
+\end{document}
