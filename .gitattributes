@@ -2,9 +2,6 @@
 *.tm -text -whitespace
 *.pdf binary
 
-*.tex text eol=lf
 *.md text eol=lf
-*.yml text eol=lf
 LICENSE text eol=lf
-Makefile text eol=lf
 SHA256SUMS text eol=lf

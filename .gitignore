@@ -2,14 +2,5 @@
 /tmp
 /research
 
-# LaTeX output (including editor builds next to the sources)
-/build/
-/latex/*.pdf
-*.aux
-*.fdb_latexmk
-*.fls
-*.log
-*.out
-*.synctex.gz
-*.toc
+# Editor backups
 *~

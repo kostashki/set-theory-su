@@ -2,70 +2,53 @@
 
 Написах тази книга по време на бакалавърския си курс по теория на множествата. Започвам с парадокса на Ръсел и стигам до трансфинитната рекурсия и аксиомата за избора. Към книгата добавих и 12 задачи.
 
-**[Книга · PDF, 59 стр.](Tmnoj.pdf)** · **[Задачи · PDF, 2 стр.](zad.pdf)** · [Бележки за редакцията](NOTES.md)
+**[Започнете от глава 1](chapters/01-russell.md)** · [Съдържание](#съдържание) · [12 задачи](exercises.md) · [Бележки за редакцията](NOTES.md)
 
-Тук публикувам оригиналните PDF файлове от 2009 г. и редактирано издание в LaTeX. В новото издание запазих подредбата на ръкописа и поправих някои означения, доказателства и условията на две задачи. Предстои цялостна математическа рецензия.
+За изданието в Markdown запазих подредбата на ръкописа. Поправих някои означения и доказателства, както и условията на две задачи. Предстои цялостна математическа рецензия.
 
-I wrote this book in Bulgarian during my undergraduate set theory course. I’ve included a separate sheet of 12 exercises, the original PDFs from 2009 and a revised LaTeX edition. See the [build instructions](#building-the-pdfs) below.
-
-## Издания
-
-| Текст | Оригинал в GNU TeXmacs | Редакция в LaTeX |
-| --- | --- | --- |
-| Книга | [Tmnoj.tm](Tmnoj.tm) | [book.tex](latex/book.tex) · [глави](latex/chapters/) |
-| Задачи без решения | [zad.tm](zad.tm) | [exercises.tex](latex/exercises.tex) |
+I wrote this book in Bulgarian during my undergraduate set theory course. You can read the [14 chapters](#съдържание) and [12 exercises](exercises.md) directly on GitHub. I’ve also kept the [original files from 2009](#оригинали).
 
 ## Съдържание
 
-Номерата на страниците са от [оригиналната книга](Tmnoj.pdf). Заглавията водят към съответните файлове в LaTeX.
+Всяко заглавие води към глава в Markdown. Номерата на страниците са от [оригиналната книга](Tmnoj.pdf).
 
 | № | Глава | Стр. |
 | ---: | --- | ---: |
-| 1 | [Неограничена абстракция и парадокс на Ръсел](latex/chapters/01-russell.tex) | 2 |
-| 2 | [Аксиоматика на Цермело–Френкел](latex/chapters/02-axioms.tex) | 3 |
-| 3 | [Наредена двойка и релации](latex/chapters/03-relations.tex) | 11 |
-| 4 | [Функции и лема на Тарски за неподвижната точка](latex/chapters/04-functions.tex) | 15 |
-| 5 | [Равномощни множества](latex/chapters/05-equinumerosity.tex) | 18 |
-| 6 | [Сравняване по мощност и теорема на Кантор–Шрьодер–Бернщайн](latex/chapters/06-cardinality.tex) | 19 |
-| 7 | [Теорема на Кантор за степенното множество](latex/chapters/07-power-set.tex) | 21 |
-| 8 | [Изброими и неизброими множества](latex/chapters/08-countability.tex) | 23 |
-| 9 | [Частични и строги частични наредби](latex/chapters/09-orders.tex) | 27 |
-| 10 | [Гъсти наредби и теорема на Кантор](latex/chapters/10-dense-orders.tex) | 32 |
-| 11 | [Полурешетки, решетки, умножение на наредби и добра наредба](latex/chapters/11-lattices.tex) | 37 |
-| 12 | [Ординални числа и трансфинитна индукция](latex/chapters/12-ordinals.tex) | 43 |
-| 13 | [Аксиомна схема за замяната и трансфинитна рекурсия](latex/chapters/13-recursion.tex) | 49 |
-| 14 | [Операции с ординали, безкрайност и избор](latex/chapters/14-choice.tex) | 54 |
+| 1 | [Неограничена абстракция и парадокс на Ръсел](chapters/01-russell.md) | 2 |
+| 2 | [Аксиоматика на Цермело–Френкел](chapters/02-axioms.md) | 3 |
+| 3 | [Наредена двойка и релации](chapters/03-relations.md) | 11 |
+| 4 | [Функции и лема на Тарски за неподвижната точка](chapters/04-functions.md) | 15 |
+| 5 | [Равномощни множества](chapters/05-equinumerosity.md) | 18 |
+| 6 | [Сравняване по мощност и теорема на Кантор–Шрьодер–Бернщайн](chapters/06-cardinality.md) | 19 |
+| 7 | [Теорема на Кантор за степенното множество](chapters/07-power-set.md) | 21 |
+| 8 | [Изброими и неизброими множества](chapters/08-countability.md) | 23 |
+| 9 | [Частични и строги частични наредби](chapters/09-orders.md) | 27 |
+| 10 | [Гъсти наредби и теорема на Кантор](chapters/10-dense-orders.md) | 32 |
+| 11 | [Полурешетки, решетки, умножение на наредби и добра наредба](chapters/11-lattices.md) | 37 |
+| 12 | [Ординални числа и трансфинитна индукция](chapters/12-ordinals.md) | 43 |
+| 13 | [Аксиомна схема за замяната и трансфинитна рекурсия](chapters/13-recursion.md) | 49 |
+| 14 | [Операции с ординали, безкрайност и избор](chapters/14-choice.md) | 54 |
 
-В §6.2 използвам лемата за неподвижната точка от §4.2, за да построя биекция от две инекции в противоположни посоки. Така доказвам теоремата на Кантор–Шрьодер–Бернщайн. В §8.2 я прилагам, за да покажа, че интервалът (0, 1) е равномощен на декартовия си квадрат.
+В [§6.2](chapters/06-cardinality.md#62-теорема-на-канторшрьодербернщайн) използвам лемата за неподвижната точка от [§4.2](chapters/04-functions.md#42-лема-на-тарски-за-неподвижната-точка), за да построя биекция от две инекции в противоположни посоки. Така доказвам теоремата на Кантор–Шрьодер–Бернщайн. В [§8.2](chapters/08-countability.md#82-неизброими-множества) я прилагам, за да покажа, че интервалът (0, 1) е равномощен на декартовия си квадрат.
 
-## Building the PDFs
+## Оригинали
 
-Стартирайте `make` в основната директория. Ще получите `build/book.pdf` и `build/exercises.pdf`. При успешна компилация в GitHub Actions двата файла са достъпни и в архива `set-theory-bg` в раздела **Actions**.
+| Текст | PDF | GNU TeXmacs |
+| --- | --- | --- |
+| Книга | [Tmnoj.pdf · 59 стр.](Tmnoj.pdf) | [Tmnoj.tm](Tmnoj.tm) |
+| Задачи без решения | [zad.pdf · 2 стр.](zad.pdf) | [zad.tm](zad.tm) |
 
-The build uses LuaLaTeX, Bulgarian hyphenation and Noto Serif. On Debian or Ubuntu, install the dependencies and run the following from the repository root.
-
-```sh
-sudo apt-get update
-sudo apt-get install make latexmk texlive-luatex texlive-latex-recommended \
-  texlive-lang-cyrillic fonts-noto-core
-make
-```
-
-| Command | Result |
-| --- | --- |
-| `make check` | Verifies the four original files against [SHA256SUMS](SHA256SUMS) and checks the chapter and exercise counts. Works without TeX. |
-| `make pdf` | Builds both documents in `build/`. Latexmk reruns LuaLaTeX to resolve the contents and page numbers. |
-| `make clean` | Removes the PDFs and auxiliary files generated by latexmk. |
-
-In an editor, open `latex/` as the working directory and compile `book.tex` or `exercises.tex` with LuaLaTeX. The two documents share [preamble.tex](latex/preamble.tex). TeXmacs is only needed to edit the original sources.
+Запазих четирите файла без промени. Контролните им суми са в [SHA256SUMS](SHA256SUMS).
 
 ## Поправки
 
-Редактирайте файловете в `latex/`. За математическа поправка посочете главата или задачата, мястото в оригинала и кратък аргумент за промяната. Запишете съществените промени в [NOTES.md](NOTES.md). Четирите оригинални файла остават непроменени.
+Редактирайте съответната [глава](chapters/) или [задача](exercises.md) директно в Markdown. За формулите използвам [математическия синтаксис на GitHub](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions).
+
+При математическа поправка посочете мястото в оригинала и кратък аргумент за промяната. Запишете съществените промени в [NOTES.md](NOTES.md).
 
 ## Лиценз
 
-Публикувам книгата, задачите и документацията, включително оригиналите в TeXmacs и PDF и редакцията в LaTeX, под лиценз [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+Публикувам книгата, задачите и документацията, включително оригиналите в TeXmacs и PDF и редакцията в Markdown, под лиценз [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
 
 При споделяне ме посочете като автор, добавете връзки към [източника](https://github.com/kostashki/set-theory-su) и лиценза и отбележете направените промени. Публикувайте преработките под същия или съвместим лиценз.
 
